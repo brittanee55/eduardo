@@ -1,0 +1,10 @@
+
+/* Animation utilities */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .75s ease, transform .75s ease}
+.reveal.visible{opacity:1;transform:none}
+.delay-1{transition-delay:.12s}.delay-2{transition-delay:.24s}.delay-3{transition-delay:.36s}
+.parallax{will-change:transform}
+.hover-glow:hover{box-shadow:0 0 0 1px rgba(255,177,75,.35),0 22px 70px rgba(242,122,33,.22)}
+.page-transition{animation:pageIn .55s ease both}
+@keyframes pageIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.counter{font-variant-numeric:tabular-nums}
